@@ -14,10 +14,10 @@ Content: Customer, product, order, and revenue details
 Processed: Cleaned, aggregated, and enriched for revenue and profitability analysis
 
 
-Key Columns:
+--Key Columns:
 order_id, customer_id, product_category, revenue_actual, revenue_expected, profit_margin, revenue_loss, order_date
 
-Tools & Technologies
+--Tools & Technologies--
 
 Languages & Libraries: Python (Pandas, NumPy, Plotly), SQL (PostgreSQL)
 
@@ -25,7 +25,7 @@ Visualization & Dashboard: Matplotlib, Seaborn, Plotly, Power BI
 
 Database: PostgreSQL (for advanced SQL queries)
 
-Project Steps
+--Project Steps--
 
 Data Cleaning & Preparation
 
@@ -49,13 +49,13 @@ Calculated revenue lost per product, category, and customer
 
 Profit margin analysis to identify high/low performing segments
 
-SQL Analysis
+--SQL Analysis--
 
 Advanced queries to extract actionable insights
 
 Revenue per category, revenue loss trends, top customers by revenue loss
 
-Dashboard Creation
+--Dashboard Creation--
 
 Interactive KPIs for total revenue, revenue loss, and profit margin
 
@@ -63,7 +63,7 @@ Visualizations: Line charts, bar charts, treemaps, heatmaps
 
 Filters: Product category, product, region, and time period
 
-Key Insights
+--Key Insights--
 
 Top product categories contributing to revenue leakage
 
@@ -73,7 +73,7 @@ Revenue leakage trends over time highlight areas for improvement
 
 High-value customers with potential revenue loss identified
 
-Dashboard
+--Dashboard--
 
 Interactive KPIs & Charts:
 
@@ -91,7 +91,7 @@ Location: dashboard/ folder
 
 "C:\Users\abina\Pictures\Screenshots\revenue_leakage & profitability_analysis.png"
 
-How to Run
+--How to Run--
 
 Clone the repository:
 
