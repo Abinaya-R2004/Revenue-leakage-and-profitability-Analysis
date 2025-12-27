@@ -1,11 +1,11 @@
 # Revenue-leakage-and-profitability-Analysis
 Revenue Leakage & Profitability Analysis is an end-to-end data analytics project aimed at identifying revenue loss points and analyzing profitability for a Brazilian e-commerce dataset. The project demonstrates the full analytics workflow, including data cleaning, exploratory data analysis, SQL-based analysis, and interactive dashboard creation.
 
-Project Overview
+--Project Overview--
 
 This project performs an end-to-end analysis of revenue leakage and profitability using a Brazilian e-commerce dataset. The goal is to identify revenue loss points, analyze profitability by category/product, and provide actionable business insights. An interactive dashboard was also created to visualize key metrics for decision-making.
 
-Dataset
+--Dataset--
 
 Source: Brazilian e-commerce dataset (publicly available)
 
